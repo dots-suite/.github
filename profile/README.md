@@ -50,6 +50,7 @@ Producing FAIR data is only half the job — it also needs to stay conformant ov
 
 - <a href="https://hal.science/hal-05175910v1" target="_blank">DH2025, Lisbon, PT — _FAIRly publishing your textual data with DoTS_</a>
 - <a href="https://hal.science/hal-05864097v1" target="_blank">EADH2026, Kraków, PL — _An open toolkit for FAIR TEI publishing and analysis_</a>
+- <a href="https://www.chartes.psl.eu/gazette-chartiste/agenda/lancement-de-dots-suite" target="_blank">École nationale des chartes - PSL, Paris, FR — Official DoTS-suite Launch Day</a>
 
 ## Funding
 
